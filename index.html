@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Score Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🏏 IPL Score Analyzer</h1>
+
+    <textarea
+        id="overs"
+        placeholder="Example:
+6,12,8,14,10,15,7,5,11,12,8,10,15,20,18,9,14,22,16,12">
+    </textarea>
+
+    <button onclick="analyze()">
+        Analyze Match
+    </button>
+
+    <div id="results" class="grid"></div>
+
+    <canvas id="scoreChart"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
